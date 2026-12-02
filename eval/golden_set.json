@@ -1,0 +1,74 @@
+[
+  {
+    "id": "barch-daylight",
+    "workspace_id": "studio_barch",
+    "question": "What daylight level is suitable at the model-making benches?",
+    "ground_truth_chunk_ids": ["chunk_bcad790e23d644ce"]
+  },
+  {
+    "id": "barch-ventilation",
+    "workspace_id": "studio_barch",
+    "question": "How should the studio manage summer comfort without relying on cooling?",
+    "ground_truth_chunk_ids": ["chunk_c3c33a5002962042"]
+  },
+  {
+    "id": "barch-reuse",
+    "workspace_id": "studio_barch",
+    "question": "Which elements should be salvaged or reused during the retrofit?",
+    "ground_truth_chunk_ids": ["chunk_bb2dd74b35aa7686"]
+  },
+  {
+    "id": "barch-courtyard-sun",
+    "workspace_id": "studio_barch",
+    "question": "What height-to-distance ratio was used to study winter sun in the courtyard?",
+    "ground_truth_chunk_ids": ["chunk_6a7a4faf01ce415f"]
+  },
+  {
+    "id": "barch-access",
+    "workspace_id": "studio_barch",
+    "question": "What route and ramp guidance applies from the street into the community room?",
+    "ground_truth_chunk_ids": ["chunk_dc2bac9ae9f8b888"]
+  },
+  {
+    "id": "barch-structure",
+    "workspace_id": "studio_barch",
+    "question": "What planning grid and lateral stability approach does the timber atelier use?",
+    "ground_truth_chunk_ids": ["chunk_bd9bcc4e737a772a"]
+  },
+  {
+    "id": "urban-catchment",
+    "workspace_id": "urban_lab",
+    "question": "How should the station walking catchments be mapped around the rail yard?",
+    "ground_truth_chunk_ids": ["chunk_0b85b06d3905bb06"]
+  },
+  {
+    "id": "urban-density",
+    "workspace_id": "urban_lab",
+    "question": "Where should higher floor-area ratios be concentrated in the transit district?",
+    "ground_truth_chunk_ids": ["chunk_dd51a29656218d70"]
+  },
+  {
+    "id": "urban-blocks",
+    "workspace_id": "urban_lab",
+    "question": "What maximum block length and crossing strategy improves route choice?",
+    "ground_truth_chunk_ids": ["chunk_78033cb86597d383"]
+  },
+  {
+    "id": "urban-egress",
+    "workspace_id": "urban_lab",
+    "question": "Which details need checking when confirming occupant load and exits under NBC 2016?",
+    "ground_truth_chunk_ids": ["chunk_9c5264d71dc84ff6"]
+  },
+  {
+    "id": "urban-fire-access",
+    "workspace_id": "urban_lab",
+    "question": "What should be confirmed for fire appliance approach and hard-standing?",
+    "ground_truth_chunk_ids": ["chunk_1b2ff6df55a70eab"]
+  },
+  {
+    "id": "urban-runoff",
+    "workspace_id": "urban_lab",
+    "question": "What sequence of measures is recommended for runoff management?",
+    "ground_truth_chunk_ids": ["chunk_f06f5296803b3810"]
+  }
+]
